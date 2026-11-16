@@ -1,0 +1,20 @@
+[
+    {
+        "name": "yesna",
+        "uuid": "c37e",
+        "age": "19",
+        "email": "yesna@gmail.com",
+        "password": "1234567",
+        "signup_time": "16-11-2026 11:17:04 AM",
+        "role": "student"
+    },
+    {
+        "name": "afreen",
+        "uuid": "4b23",
+        "age": "19",
+        "email": "afreen@gmail.com",
+        "password": "123456",
+        "signup_time": "16-11-2026 11:17:34 AM",
+        "role": "teacher"
+    }
+]
