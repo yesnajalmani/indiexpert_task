@@ -1,0 +1,14 @@
+[
+    {
+        "name": "yesna",
+        "studentsid": "d631",
+        "id": "101",
+        "age": "19",
+        "qualification": [
+            "bsc"
+        ],
+        "email": "yesna@gmail.com",
+        "password": "1234",
+        "signup_time": "29-10-2026 12:34:37 PM"
+    }
+]
