@@ -1,5 +1,5 @@
-from signup.signup import students, teachers
-from login.login import login
+from pythontask.dashboard.signup.signup import students, teachers
+from pythontask.dashboard.login.login import login
 
 
 
@@ -18,10 +18,10 @@ def menu():
        
 
         if choice == 1:
-            ob=students()
+            ob = students()
             ob.reg()
         elif choice == 2:
-            obj=teachers()
+            obj = teachers()
             obj.reg()
         elif choice == 3:
             login()
